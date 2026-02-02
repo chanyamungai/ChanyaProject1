@@ -6,6 +6,7 @@
     <title>Home Page</title>
     <link rel="stylesheet" href="dist/css/bootstrap.css">
     <script src="dist/js/bootstrap.js"></script>
+    
 </head>
 <body>
     <!-- Section one starts here -->
@@ -40,19 +41,36 @@
                  <div class="carousel-inner">
                     <!-- Below is the div with the first image -->
                     <div class="carousel-item active">
-                        <img src="images/events1.webp" alt="slide1" class="d-block w-100">
+                        <img src="images/events1.webp" alt="slide1" class="d-block w-100" height="400px">
+                          <div class="carousel-caption d-none d-md-block">
+                                <b><h5 class="text-dark">Discover Amazing Events Near You</h5></b>
+                                <b><p class="text-dark">Book tickets for concerts, workshops, festivals, and more in just a few clicks.</p></b>
+                                <a href="#" class="btn btn-warning">Book Now</a>
+                            </div>
                     </div>
                     <!-- Below is the div with the second image  -->
                     <div class="carousel-item">
-                        <img src="images/events2.webp" alt="slide2" class="d-block w-100">
+                        <img src="images/events2.webp" alt="slide2" class="d-block w-100"height="400px">
+                         <div class="carousel-caption d-none d-md-block">
+                            <b><h5>Don’t Miss Out on Trending Events</h5></b>
+                            <p class="text-info">Stay updated with the most popular events happening this week.</p>
+                        </div>
                     </div>
                     <!-- Below id the div with the third image -->
                     <div class="carousel-item">
-                        <img src="images/events3.webp" alt="slide3" class="d-block w-100">
+                        <img src="images/events3.webp" alt="slide3" class="d-block w-100"height="400px">
+                        <div class="carousel-caption d-none d-md-block">
+                            <b><h5 class="text-primary">Easy & Fast Booking</h5></b>
+                            <p class="text-">Browse events, choose seats, and secure your spot instantly.</p>
+                        </div>
                     </div>
                     <!-- Below is the div with the fourth image -->
                      <div class="carousel-item">
-                        <img src="images/events4.webp" alt="slide4" class="d-block w-100">
+                        <img src="images/events4.webp" alt="slide4" class="d-block w-100"height="400px">
+                        <div class="carousel-caption d-none d-md-block">
+                            <b><h5 class="text-danger">Easy & Fast Booking</h5></b>
+                            <p class="text-primary">Browse events, choose seats, and secure your spot instantly.</p>
+                        </div>
                      </div>
                  </div>
                 </div>
@@ -60,20 +78,24 @@
                 <a href="#mycarousel" data-bs-slide="prev"  class="carousel-control-prev"><span class="carousel-control-prev-icon bg-danger"></span></a>
                 <a href="#mycarousel" data-bs-slide="next" class="carousel-control-next"><span class="carousel-control-next-icon bg-danger"></span></a>
             </div>
-        </section>
+        </section><br><br>
 
         <!-- Section two ends here -->
         <!-- Section three starts here -->
          <section">
         <!-- Search Bar -->
-        <div class="container my-4">
-            <input type="text" class="form-control" placeholder="Search events.....">
-            <button class="btn btn-primary mt-2">Search</button>
+        <div class="d-flex">
+            <input type="text" class="form-control mb-2" placeholder="search">
+            <button class="btn btn-primary">Search</button>
         </div>
          </section><hr><br>
         <!-- Section three ends here -->
         <!-- Section four starts here -->
-        <center><b><h2>Upcoming Events 2026</h2></b></center>
+           <div class="d-flex align-items-center my-4">
+            <hr class="flex-grow-1" style="border-top: 1px solid black; margin-right: 10px;">
+            <h4 class="m-0">Upcomig Events</p></h4>
+            <hr class="flex-grow-1" style="border-top: 1px solid black; margin-left: 10px;">
+        </div>
          <section class="row bg-dark p-5 text-center">
             <div class="col-lg-4">
                 <div class="card shadow">
@@ -117,7 +139,12 @@
          </section><hr><br>
         <!-- Section four stats here -->
         <!-- Section five starts here -->
-        <center><h2><h3>Popular events</h3></h2></center>
+        <div class="d-flex align-items-center my-4">
+            <hr class="flex-grow-1" style="border-top: 1px solid black; margin-right: 10px;">
+            <h4 class="m-0">Popular Events</p></h4>
+            <hr class="flex-grow-1" style="border-top: 1px solid black; margin-left: 10px;">
+        </div>
+
         <section class="row text-center">
             <div class="col-lg-4">
                 <img src="images/concert.webp" alt="concert" width="200px" height="200px">
@@ -154,7 +181,11 @@
         </section><hr><br>
         <!-- Section six ends here -->
         <!-- Section seven starts-->
-        <center> <h1>How it works</h1></center>
+          <div class="d-flex align-items-center my-4">
+            <hr class="flex-grow-1" style="border-top: 1px solid black; margin-right: 10px;">
+            <h4 class="m-0">How it works</p></h4>
+            <hr class="flex-grow-1" style="border-top: 1px solid black; margin-left: 10px;">
+        </div>
         <section class="row">
             <div class="col-md-3">
                 <h3>Browse events</h3>
